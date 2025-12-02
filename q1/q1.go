@@ -51,7 +51,7 @@ func rotateDialTwo(rotation string, start int) (int, int) {
 }
 
 func main() {
-	file, err := os.Open("q1input.txt")
+	file, err := os.Open("./q1/q1input.txt")
 	if err != nil {
 		fmt.Println("Error opening file:", err)
 	}
